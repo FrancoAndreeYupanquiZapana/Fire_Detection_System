@@ -1,0 +1,10 @@
+# Ignorar entornos virtuales
+venv/
+
+# Archivos de Python que no deben ir
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
